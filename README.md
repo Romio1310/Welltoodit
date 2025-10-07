@@ -1,98 +1,85 @@
-# Welltood## ✨ What makes it special?
+# Welltoodit - Collection of Useful Web Applications
 
-- **🚀 Instant Access** - Opens immediately, no loading screens
-- **💾 Never Lose Your Notes** - Everything saves automatically as you type
-- **🎨 Clean Interface** - No distractions, just you and your thoughts  
-- **📱 Works Everywhere** - Desktop, tablet, or phone - it just works
-- **🔒 Private** - Your notes stay on your device, not our servers
-- **🌙 Dark Mode** - Easy on the eyes with automatic theme detection
-- **📊 Live Stats** - Real-time word and character counting
-- **⌨️ Keyboard Shortcuts** - Power user friendly with quick shortcuts
-- **📥 Export Ready** - Download your notes as text files instantlyline Notepad �
+> A curated collection of simple, powerful web applications built with modern technologies
 
-> A clean, simple, and reliable notepad that lives in your browser
+## 📁 Projects
 
-## What is this?
+### 📝 [To-Do-App](./To-Do-App/)
+A clean, simple, and reliable notepad that lives in your browser. Perfect for quick notes, brainstorming, and temporary text storage.
 
-Sometimes you just need to jot something down quickly - a phone number, a random thought, or draft an email. **Welltoodit** is your go-to digital notepad that's always there when you need it. No sign-ups, no complications, just pure simplicity.
+**Features:**
+- 🚀 Instant access, no loading screens
+- 💾 Auto-save functionality  
+- 🎨 Clean, distraction-free interface
+- 📱 Works on all devices
+- 🔒 Privacy-focused (stays on your device)
+- 🌙 Dark mode support
+- ⌨️ Keyboard shortcuts
 
-Think of it as your digital sticky note that never falls off your monitor! 😄
-
-## ✨ What makes it special?
-
-- **🚀 Instant Access** - Opens immediately, no loading screens
-- **💾 Never Lose Your Notes** - Everything saves automatically as you type
-- **🎨 Clean Interface** - No distractions, just you and your thoughts  
-- **� Works Everywhere** - Desktop, tablet, or phone - it just works
-- **� Private** - Your notes stay on your device, not our servers
-
-## 🎯 Perfect for:
-
-- Quick brainstorming sessions
-- Temporary text storage while switching between apps
-- Drafting messages before sending
-- Taking notes during calls
-- Shopping lists that you can access anywhere
-- Code snippets and random ideas
-
-## 🚀 Getting Started
-
-**It's ridiculously simple:**
-
-1. **Open** `index.html` in any web browser
-2. **Start typing** - your notes save automatically
-3. **Come back later** - everything will be exactly where you left it
-
-That's it! No tutorials needed.
-
-### ⌨️ Keyboard Shortcuts
-- **Ctrl+S** (Cmd+S) - Manual save (though auto-save has you covered!)
-- **Ctrl+D** (Cmd+D) - Download your note as a text file
-- **Ctrl+N** (Cmd+N) - Clear note (with confirmation)
-- **Ctrl+T** (Cmd+T) - Toggle between light and dark themes
-
-## 🛠️ Technical Stack
-
-Built with modern web technologies and best practices:
-
-- **HTML5** - Semantic, accessible markup
-- **CSS3** - Modern styling with CSS custom properties for themes
-- **Vanilla JavaScript** - Clean, modular ES6+ code (no frameworks needed!)
-- **LocalStorage** - Client-side persistence for privacy
-- **Responsive Design** - Works seamlessly on all devices
-
-### 📁 Project Structure
-```
-welltoodit/
-├── assets/
-│   ├── css/
-│   │   └── styles.css      # Main stylesheet with theme support
-│   └── js/
-│       └── app.js          # Application logic and features
-├── index.html              # Main HTML structure
-├── README.md               # You're reading this!
-├── CONTRIBUTING.md         # Contribution guidelines
-└── LICENSE                 # MIT License
-```
-
-## 🤝 Want to contribute?
-
-Found a bug? Have a cool idea? This project welcomes contributors of all skill levels!
-
-**Easy wins for beginners:**
-- Fix typos or improve documentation
-- Suggest new features
-- Test on different devices
-
-**For the more adventurous:**
-- Add dark mode toggle
-- Implement word counter
-- Create export functionality
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+**Tech Stack:** HTML5, CSS3, Vanilla JavaScript  
+[**→ Open To-Do-App**](./To-Do-App/index.html)
 
 ---
 
-**Built with ❤️ for anyone who needs a reliable place to put their thoughts.**
+### 🔍 [OCR Hub](./OCR-Hub/)
+A powerful OCR (Optical Character Recognition) application that converts images and PDFs to editable text instantly. Built with modern React and AI-powered text extraction.
+
+**Features:**
+- 📸 Upload images or PDFs for text extraction
+- ⚡ Lightning-fast OCR processing with Tesseract.js
+- 📱 Responsive design - works on desktop, tablet, and mobile
+- 🎨 Beautiful modern UI with Tailwind CSS
+- 📋 One-click copy to clipboard
+- 💾 Download extracted text as files
+- 🔒 Client-side processing - your data stays private
+- 📊 Processing progress indicators
+- 🎯 High accuracy text recognition
+
+**Tech Stack:** React 19, Tailwind CSS, Tesseract.js, PDF.js, Node.js  
+[**→ Open OCR Hub**](https://ocr-hub.vercel.app/)
+
+## 🚀 Getting Started
+
+Each project is self-contained in its own folder:
+
+### For To-Do-App:
+```bash
+cd To-Do-App
+open index.html
+```
+
+### For OCR Hub:
+```bash
+cd OCR-Hub
+npm install
+npm start
+```
+
+## 🤝 Contributing
+
+We welcome contributions of all kinds! Whether you want to:
+
+- 🐛 Fix bugs
+- ✨ Add new features
+- 📚 Improve documentation
+- 🆕 Add new applications
+- 🎨 Improve UI/UX
+
+### How to Contribute:
+1. Fork this repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is open source and available under the [MIT License](./To-Do-App/LICENSE).
+
+## 🌟 Contributors
+
+Thanks to all the amazing contributors who help make these projects better!
+
+---
+
+**Built with ❤️ for productivity and innovation**
